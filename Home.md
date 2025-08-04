@@ -1,0 +1,19 @@
+# Welcome to the Ace's Spell Utils wiki!
+
+Here you'll find some helpful tutorials on some of the more niche or complex capabilities of the API.
+
+## Blockbench
+- __Modeling a custom sheath__
+- __Modeling a unique spellcasting entity__
+
+## Items
+- __Implementing a custom sheath__
+- __Imbueable Curio items__
+- __Imbueable Staff items__
+
+## Entities
+- __Making a custom boss__
+- __Spell combo goal__
+
+## Misc
+- __Attribute list__
