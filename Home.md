@@ -3,7 +3,7 @@
 Here you'll find some helpful tutorials on some of the more niche or complex capabilities of the API.
 
 ## Blockbench
-- __Modeling a custom sheath__
+- [__Modeling A Custom Sheath__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Modeling-a-custom-sheath)
 - __Modeling a unique spellcasting entity__
 
 ## Items
