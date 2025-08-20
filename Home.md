@@ -16,4 +16,5 @@ Here you'll find some helpful tutorials on some of the more niche or complex cap
 - __Spell combo goal__
 
 ## Misc
+- How To Use The Boss Music Manager
 - [__Attribute List__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Attribute-List)
