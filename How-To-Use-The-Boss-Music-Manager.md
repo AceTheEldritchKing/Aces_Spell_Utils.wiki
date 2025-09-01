@@ -29,5 +29,5 @@ A int method; this takes in an integer value corresponding to the Phase Enum val
 ### `public boolean hasTransitionPhase()`
 A Boolean method, return `true` if you have a transition phase for your boss. Set this to `false` if your boss does not have a transition phase.
 
-### `public int usePhaseForMusicChange()`
+### `public int usePhaseAsTransition()`
 A int method; this takes in an integer value corresponding to the Phase Enum value for when you want the transition music to play. This takes in a value between 1-11, 1 corresponding to the SecondPhase and so on, with 11 denoting the TwelfthPhase value.
