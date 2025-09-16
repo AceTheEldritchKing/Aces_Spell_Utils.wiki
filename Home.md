@@ -18,3 +18,4 @@ Here you'll find some helpful tutorials on some of the more niche or complex cap
 ## Misc
 - [__How To Use The Boss Music Manager__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/How-To-Use-The-Boss-Music-Manager)
 - [__Attribute List__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Attribute-List)
+- __Utilizing Custom Shaders__
