@@ -13,7 +13,7 @@ Here you'll find some helpful tutorials on some of the more niche or complex cap
 - __Imbueable Staff Items__
 - __Magic Gun Items__
 - __Emissive Geckolib Armor__
-- __Loot Bag Items__
+- [__Loot Bag Items__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Loot-Bag-Items)
 - __Active & Passive Ability Swords__
 
 ## Entities
