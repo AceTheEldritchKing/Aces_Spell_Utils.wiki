@@ -22,7 +22,7 @@ Here you'll find some helpful tutorials on some of the more niche or complex cap
 - __Making a custom Domain Entity__
 
 ## Spells
-- __List of Custom Spell Schools__
+- [__List of Custom Spell Schools__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/List-of-Custom-Spell-Schools)
 - __Abstract Summon Spell__
 
 ## Misc
