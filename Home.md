@@ -21,7 +21,7 @@ Here you'll find some helpful tutorials on some of the more niche or complex cap
 - __Making a custom Domain Entity__
 
 ## Spells
-- __List of Custom Spell Schools_
+- __List of Custom Spell Schools__
 - __Abstract Summon Spell__
 
 ## Misc
