@@ -7,13 +7,15 @@ Here you'll find some helpful tutorials on some of the more niche or complex cap
 - __Modeling a unique spellcasting entity__
 
 ## Items
-- [__Implementing a custom sheath__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Implementing-A-Custom-Sheath)
-- __Imbueable Curio items__
-- __Imbueable Staff items__
+- [__Implementing a Custom Sheath__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Implementing-A-Custom-Sheath)
+- __Imbueable Curio Items__
+- __Imbueable Staff Items__
+- __Magic Gun Items
 
 ## Entities
-- __Making a custom boss__
-- __Spell combo goal__
+- __Making a Custom Boss__
+- __Spell Combo Goal__
+- __Making a custom Domain Entity__
 
 ## Misc
 - [__How To Use The Boss Music Manager__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/How-To-Use-The-Boss-Music-Manager)
