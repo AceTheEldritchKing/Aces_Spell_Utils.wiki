@@ -18,3 +18,21 @@ Increases spell damage to an entity based on the attacker's spell res penetratio
 
 ### Evasive
 Increases entity i-frames after hit by the attribute value.
+
+### Magic Crit Chance
+The chance for a spell to proc a critical hit.
+
+### Magic Crit Damage
+The amount of bonus damage after dealing a critical hit from a spell.
+
+### Magic Projectile Crit Chance
+The chance for only a spell projectile to proc a critical hit.
+
+### Magic Projectile Crit Damage
+The amount of bonus damage after dealing a critical hit from only a spell projectile.
+
+### Magic Projectile Bonus Damage
+A bonus amount of damage taken as a percentage of the base damage added onto the base for an increased total ONLY for spell projectiles.
+
+### Life Recovery
+The amount of health taken as a percentage from max HP to recover on hit.
