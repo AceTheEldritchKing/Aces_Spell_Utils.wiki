@@ -11,6 +11,7 @@ Here you'll find some helpful tutorials on some of the more niche or complex cap
 - __Imbueable Curio Items__
 - __Imbueable Staff Items__
 - __Magic Gun Items__
+- __Emissive Geckolib Armor__
 
 ## Entities
 - __Making a Custom Boss__
