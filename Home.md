@@ -7,7 +7,7 @@ Here you'll find some helpful tutorials on some of the more niche or complex cap
 - __Modeling a unique spellcasting entity__
 
 ## Items
-- [[__Implementing a custom sheath__]]
+- [__Implementing a custom sheath__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/_new)
 - __Imbueable Curio items__
 - __Imbueable Staff items__
 
