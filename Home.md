@@ -12,13 +12,20 @@ Here you'll find some helpful tutorials on some of the more niche or complex cap
 - __Imbueable Staff Items__
 - __Magic Gun Items__
 - __Emissive Geckolib Armor__
+- __Loot Bag Items__
+- __Active & Passive Ability Swords__
 
 ## Entities
 - __Making a Custom Boss__
 - __Spell Combo Goal__
 - __Making a custom Domain Entity__
 
+## Spells
+- __List of Custom Spell Schools_
+- __Abstract Summon Spell__
+
 ## Misc
 - [__How To Use The Boss Music Manager__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/How-To-Use-The-Boss-Music-Manager)
 - [__Attribute List__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Attribute-List)
 - __Utilizing Custom Shaders__
+- __Custom Item Rarities__
