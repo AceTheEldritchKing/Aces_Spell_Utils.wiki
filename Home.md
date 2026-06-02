@@ -10,7 +10,7 @@ Here you'll find some helpful tutorials on some of the more niche or complex cap
 - [__Implementing a Custom Sheath__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Implementing-A-Custom-Sheath)
 - __Imbueable Curio Items__
 - __Imbueable Staff Items__
-- __Magic Gun Items
+- __Magic Gun Items__
 
 ## Entities
 - __Making a Custom Boss__
