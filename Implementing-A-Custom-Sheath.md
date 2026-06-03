@@ -2,7 +2,7 @@
 Creating a custom sheath is a straight forward process. Below are the steps you can take to create your own custom sheath. Note, this is using a normal curio entity and not a Geckolib or Azurelib item. If you want to use either of the libraries for an animated model for your sheath, I recommend also looking at how their item implementation works as well. This guide will assume that you understand the basics of Java enough to follow along.
 
 ## Creating the Sheath Class
-To start, first create a new custom class in your items Java package in your mod (I often nest my packages as item -> curios -> item.java). For this example, we'll be calling the class ``ExampleSheathCurioItem``. From there, you'll extend the ``SheathCurioItem`` class and add any methods that the class requires you to override. You'll want to add a variable to define the length of time for the cooldown of the passive ability for the sheath item.
+To start, first create a new custom class in your items Java package in your mod (I often nest my packages as item -> curios -> item.java). For this example, we'll be calling the class ``ExampleSheathCurioItem``. From there, you'll extend the ``SheathCurioItem`` class and import any methods that the class requires you to override. You'll want to add a variable to define the length of time for the cooldown of the passive ability for the sheath item.
 
 ```java
 public class ExampleSheathCurioItem extends SheathCurioItem {
