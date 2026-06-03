@@ -12,7 +12,7 @@ Here you'll find some helpful tutorials on some of the more niche or complex cap
 - [__Implementing Passive Ability Spellbooks__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Implementing-Passive-Ability-Spellbooks)
 - __Imbueable Staff Items__
 - __Magic Gun Items__
-- __Emissive Geckolib Armor__
+- [__Emissive Geckolib Armor__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Emissive-Geckolib-Armor)
 - [__Loot Bag Items__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Loot-Bag-Items)
 - __Active & Passive Ability Swords__
 
