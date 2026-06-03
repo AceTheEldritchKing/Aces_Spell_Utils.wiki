@@ -18,7 +18,7 @@ Here you'll find some helpful tutorials on some of the more niche or complex cap
 
 ## Entities
 - __Making a Custom Boss__
-- __Spell Combo Goal__
+- [__Spell Combo Goal__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Spell-Combo-Goal)
 - __Making a custom Domain Entity__
 
 ## Spells
