@@ -10,6 +10,7 @@ public ExampleImbueCurioItem() {
 ```
 
 ## List of Item Rarities
+Below are the list of item rarities along with a preview of their tooltip color.
 
 ### Glacial $\color{#4fc6ff}{\text{■}}$
 Used for ice items or similar
@@ -22,3 +23,15 @@ Used for nature items or similar
 
 ### Cosmic $\color{#9b13e8}{\text{■}}$
 Used for space items or similar
+
+### Forbidden $\color{#121f1b}{\text{■}}$
+Used for ancient items or similar
+
+### Arid $\color{#FFB642}{\text{■}}$
+Used for ancient items or similar
+
+### Accursed $\color{#F52C2C}{\text{■}}$
+Used for evil items or similar
+
+### Sculk $\color{#0B9A9C}{\text{■}}$
+Used for sculk items or similar
