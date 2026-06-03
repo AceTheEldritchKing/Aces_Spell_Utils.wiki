@@ -9,7 +9,7 @@ public class ExamplePassiveAbilitySpellbook extends PassiveAbilitySpellbook {
 
     public ExamplePassiveAbilitySpellbook()
     {
-        super(12, ItemPropertiesHelper.equipment().fireResistant().stacksTo(1).rarity(ASRarities.ARID_RARITY_PROXY.getValue()));
+        super(12, ItemPropertiesHelper.equipment()stacksTo(1));
         withSpellbookAttributes(
                 new AttributeContainer(AttributeRegistry.MAX_MANA, 300, AttributeModifier.Operation.ADD_VALUE),
                 new AttributeContainer(AttributeRegistry.SPELL_POWER, 0.25F, AttributeModifier.Operation.ADD_MULTIPLIED_BASE)
