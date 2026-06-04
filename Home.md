@@ -17,9 +17,9 @@ Here you'll find some helpful tutorials on some of the more niche or complex cap
 - __Active & Passive Ability Swords__
 
 ## Entities
-- __Making a Custom Boss__
+- [__Making a Custom Boss__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Making-a-Custom-Boss)
 - [__Spell Combo Goal__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Spell-Combo-Goal)
-- __Making a custom Domain Entity__
+- __Making a Custom Domain Entity__
 
 ## Spells
 - [__List of Custom Spell Schools__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/List-of-Custom-Spell-Schools)
