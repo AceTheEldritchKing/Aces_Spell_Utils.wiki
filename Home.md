@@ -10,7 +10,7 @@ Here you'll find some helpful tutorials on some of the more niche or complex cap
 - [__Implementing a Custom Sheath__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Implementing-A-Custom-Sheath)
 - [__Imbueable Curio Items__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Imbueable-Curio-Items)
 - [__Implementing Passive Ability Spellbooks__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Implementing-Passive-Ability-Spellbooks)
-- __Imbueable Staff Items__
+- [__Imbueable Staff Items__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Imbueable-Staff-Items)
 - __Magic Gun Items__
 - [__Emissive Geckolib Armor__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Emissive-Geckolib-Armor)
 - [__Loot Bag Items__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Loot-Bag-Items)
