@@ -7,6 +7,7 @@ Create a new Java class for your curio item, and extend ``PresetImbueCurio`` cla
 public class ExamplePresetCurioItem extends PresetImbueCurio {
     public ExamplePresetCurioItem() {
         super(ItemPropertiesHelper.equipment().stacksTo(1).fireResistant(), Curios.NECKLACE_SLOT,
+                // Add SpellDataRegistry here, can hold only one spell
                 SpellDataRegistryHolder.of(new SpellDataRegistryHolder(SpellRegistry.RAISE_DEAD_SPELL, 10)));
     }
 }
