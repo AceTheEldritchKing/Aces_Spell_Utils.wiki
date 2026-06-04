@@ -12,7 +12,7 @@ Once you've chosen your plugin of choice, now you can actually model your sheath
 
 Here's an example of a sheath I made using Azurelib:
 
-<img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/e3e11e0b-9b00-4102-9334-b733cf9629c1" />
+<img width="960" height="520" alt="image" src="https://github.com/user-attachments/assets/e3e11e0b-9b00-4102-9334-b733cf9629c1" />
 
 ## Exporting
 ### Java Block/Item
