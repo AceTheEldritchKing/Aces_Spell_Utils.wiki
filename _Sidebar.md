@@ -1,8 +1,8 @@
-### Blockbench
+__Blockbench__
 * [Modeling A Custom Sheath](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Modeling-a-custom-sheath)
 * Modeling a unique spellcasting entity
 
-### Items
+**Items**
 * [Implementing a Custom Sheath](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Implementing-A-Custom-Sheath)
 * [Imbueable Curio Items](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Imbueable-Curio-Items)
 * [Implementing Passive Ability Spellbooks](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Implementing-Passive-Ability-Spellbooks)
@@ -12,16 +12,16 @@
 * [Loot Bag Items](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Loot-Bag-Items)
 * Active & Passive Ability Swords
 
-### Entities
+**Entities**
 * [Making a Custom Boss](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Making-a-Custom-Boss)
 * [Spell Combo Goal](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Spell-Combo-Goal)
 * Making a Custom Domain Entity
 
-### Spells
+**Spells**
 * [List of Custom Spell Schools](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/List-of-Custom-Spell-Schools)
 * Abstract Summon Spell
 
-### Misc
+**Misc**
 * [How To Use The Boss Music Manager](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/How-To-Use-The-Boss-Music-Manager)
 * [Attribute List](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Attribute-List)
 * Utilizing Custom Shaders
