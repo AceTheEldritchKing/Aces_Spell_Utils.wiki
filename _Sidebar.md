@@ -1,3 +1,6 @@
+__Home__
+* [Home](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki)
+
 __Blockbench__
 * [Modeling A Custom Sheath](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Modeling-a-custom-sheath)
 * Modeling a unique spellcasting entity
