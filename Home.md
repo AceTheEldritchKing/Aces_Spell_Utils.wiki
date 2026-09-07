@@ -30,7 +30,7 @@ Here you'll find some helpful tutorials on some of the more niche or complex cap
 - [__Preliminary Intro (READ FIRST!!)__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Preliminary-Intro)
 - [__Screen Effects__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Screen-Effects)
 - [__Roars__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Roars)
-- __Domes__
+- [__Domes__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Domes)
 - __Camera Shake__
 - __Trails & Ribbons__
 - __Shared Values__
