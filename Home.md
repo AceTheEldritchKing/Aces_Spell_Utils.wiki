@@ -27,7 +27,7 @@ Here you'll find some helpful tutorials on some of the more niche or complex cap
 
 ## VFX
 > Credit to Chocoboy for helping with the documentation for these!
-- __Preliminary Intro (READ FIRST!!)__
+- [__Preliminary Intro (READ FIRST!!)__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Preliminary-Intro)
 - __Screen Effects__
 - __Roars__
 - __Domes__
