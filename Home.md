@@ -25,6 +25,16 @@ Here you'll find some helpful tutorials on some of the more niche or complex cap
 - [__List of Custom Spell Schools__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/List-of-Custom-Spell-Schools)
 - __Abstract Summon Spell__
 
+## VFX
+- __Preliminary Intro (READ FIRST!!)__
+- __Screen Effects__
+- __Roars__
+- __Domes__
+- __Camera Shake__
+- __Trails & Ribbons__
+- __Shared Values__
+- __Testing__
+
 ## Misc
 - [__How To Use The Boss Music Manager__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/How-To-Use-The-Boss-Music-Manager)
 - [__Attribute List__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Attribute-List)
