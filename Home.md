@@ -26,6 +26,7 @@ Here you'll find some helpful tutorials on some of the more niche or complex cap
 - __Abstract Summon Spell__
 
 ## VFX
+#### Credit to Chocoboy for helping with the documentation for these!
 - __Preliminary Intro (READ FIRST!!)__
 - __Screen Effects__
 - __Roars__
