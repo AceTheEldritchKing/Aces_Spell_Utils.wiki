@@ -46,6 +46,6 @@ effect has one.
 
 ## Where to go next
 
-- [Screen Effects]() for the simplest calls
+- [Screen Effects](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Screen-Effects) for the simplest calls
 - [Roars]() and [Domes]() for the bigger set pieces
 - [Testing In Game]() to try everything without writing code first
