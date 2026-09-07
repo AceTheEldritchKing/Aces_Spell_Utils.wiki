@@ -48,4 +48,4 @@ effect has one.
 
 - [Screen Effects](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Screen-Effects) for the simplest calls
 - [Roars](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Roars) and [Domes](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Domes) for the bigger set pieces
-- [Testing In Game]() to try everything without writing code first
+- [Testing In Game](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Testing-In-Game) to try everything without writing code first
