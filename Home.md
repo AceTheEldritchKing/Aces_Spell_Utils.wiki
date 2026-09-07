@@ -32,7 +32,7 @@ Here you'll find some helpful tutorials on some of the more niche or complex cap
 - [__Roars__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Roars)
 - [__Domes__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Domes)
 - [__Camera Shake__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Camera-Shake)
-- __Trails & Ribbons__
+- [__Trails & Ribbons__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Trails-&-Ribbons)
 - __Shared Values__
 - __Testing__
 
