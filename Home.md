@@ -29,7 +29,7 @@ Here you'll find some helpful tutorials on some of the more niche or complex cap
 > Credit to Chocoboy for helping with the documentation for these!
 - [__Preliminary Intro (READ FIRST!!)__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Preliminary-Intro)
 - [__Screen Effects__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Screen-Effects)
-- __Roars__
+- [__Roars__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Roars)
 - __Domes__
 - __Camera Shake__
 - __Trails & Ribbons__
