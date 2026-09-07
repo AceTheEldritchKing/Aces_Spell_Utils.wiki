@@ -24,6 +24,16 @@ __Blockbench__
 * [List of Custom Spell Schools](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/List-of-Custom-Spell-Schools)
 * Abstract Summon Spell
 
+**VFX**
+- [__Preliminary Intro (READ FIRST!!)__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Preliminary-Intro)
+- [__Screen Effects__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Screen-Effects)
+- [__Roars__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Roars)
+- [__Domes__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Domes)
+- [__Camera Shake__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Camera-Shake)
+- [__Trails & Ribbons__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Trails-&-Ribbons)
+- [__Shared Values__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Shared-Values)
+- [__Testing__](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Testing-In-Game)
+
 **Misc**
 * [How To Use The Boss Music Manager](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/How-To-Use-The-Boss-Music-Manager)
 * [Attribute List](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/wiki/Attribute-List)
