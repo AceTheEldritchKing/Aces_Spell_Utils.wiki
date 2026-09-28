@@ -36,3 +36,6 @@ A bonus amount of damage taken as a percentage of the base damage added onto the
 
 ### Life Recovery
 The amount of health taken as a percentage from max HP to recover on hit.
+
+### Vigor Reap
+The amount of health taken as a percentage from missing HP to recover on hit.
